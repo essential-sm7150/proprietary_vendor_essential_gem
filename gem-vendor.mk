@@ -300,6 +300,7 @@ PRODUCT_PACKAGES += \
     camera.qcom \
     com.qti.chi.override_moorea \
     vendor.qti.esepowermanager@1.1-impl \
+    vendor.qti.gnss@4.0-impl \
     vendor.qti.hardware.qteeconnector@1.0-impl \
     lib-imscmservice \
     lib-imsdpl \
@@ -322,6 +323,7 @@ PRODUCT_PACKAGES += \
     libQTEEConnector_vendor \
     libadsp_default_listener \
     libadsprpc \
+    libcacertclient \
     libcamera_nn_stub \
     libcamxfdalgov7 \
     libcamxfdalgov8 \
@@ -329,6 +331,8 @@ PRODUCT_PACKAGES += \
     libcamxstatscore \
     libcamxswprocessalgo \
     libcamxtintlessalgo \
+    libcdfw \
+    libcdfw_remote_api \
     libcdsp_default_listener \
     libcdsprpc \
     libcne \
@@ -337,6 +341,7 @@ PRODUCT_PACKAGES += \
     libcom.qti.chinodeutils \
     libconfigdb \
     libcpion \
+    libdataitems \
     libdisp-aba \
     libdisplayqos \
     libdpmqmihal \
@@ -345,17 +350,20 @@ PRODUCT_PACKAGES += \
     libdrmtime \
     libdsi_netctrl \
     libdsutils \
-    libflp \
-    libgeofence \
+    libgdtap \
     libhdcpsrm \
     libhdr_tm \
     libidl \
+    libizat_client_api \
     libizat_core \
+    libjnihelper \
     libkeymasterdeviceutils \
     libkeymasterutils \
     liblbs_core \
     libloc_api_v02 \
-    liblocation_api \
+    libloc_socket \
+    liblocationservice \
+    liblocationservice_glue \
     liblowi_client \
     liblowi_wifihal \
     liblqe \
@@ -364,6 +372,7 @@ PRODUCT_PACKAGES += \
     libmdsprpc \
     libmmcamera_faceproc \
     libmmcamera_faceproc2 \
+    libmmosal \
     libnetmgr \
     libnetmgr_common \
     libnetmgr_nr_fusion \
@@ -373,6 +382,7 @@ PRODUCT_PACKAGES += \
     libpdnotifier \
     libperipheral_client \
     libqcbor \
+    libqcc_file_agent \
     libqcmaputils \
     libqcrilFramework \
     libqcrildatactl \
@@ -423,6 +433,7 @@ PRODUCT_PACKAGES += \
     libwqe \
     libwvhidl \
     libxml \
+    libxtadapter \
     libwvdrmengine \
     qcrild_librilutils \
     qtibus \
@@ -435,6 +446,15 @@ PRODUCT_PACKAGES += \
     vendor.qti.data.slm@1.0 \
     vendor.qti.esepowermanager@1.0 \
     vendor.qti.esepowermanager@1.1 \
+    vendor.qti.gnss@1.0 \
+    vendor.qti.gnss@1.1 \
+    vendor.qti.gnss@1.2 \
+    vendor.qti.gnss@2.0 \
+    vendor.qti.gnss@2.1 \
+    vendor.qti.gnss@3.0 \
+    vendor.qti.gnss@4.0-service \
+    vendor.qti.gnss@4.0 \
+    vendor.qti.hardware.cacert@1.0 \
     vendor.qti.hardware.data.cne.internal.api@1.0 \
     vendor.qti.hardware.data.cne.internal.constants@1.0 \
     vendor.qti.hardware.data.cne.internal.server@1.0 \
@@ -444,6 +464,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.data.iwlan@1.0 \
     vendor.qti.hardware.data.latency@1.0 \
     vendor.qti.hardware.data.qmi@1.0 \
+    vendor.qti.hardware.qccsyshal@1.0 \
     vendor.qti.hardware.qteeconnector@1.0 \
     vendor.qti.hardware.radio.am@1.0 \
     vendor.qti.hardware.radio.ims@1.0 \
@@ -504,6 +525,7 @@ PRODUCT_PACKAGES += \
     libimsmedia_jni \
     vendor.qti.diaghal@1.0 \
     vendor.qti.imsrtpservice@3.0 \
+    CACertService \
     CneApp \
     IWlanService \
     QtiTelephonyService \
@@ -514,6 +536,7 @@ PRODUCT_PACKAGES += \
     dpmapi \
     qcrilhook \
     manifest_android.hardware.drm@1.3-service.widevine.xml \
+    vendor.qti.gnss@4.0-service.xml \
     adpl \
     adsprpcd \
     cdsprpcd \
